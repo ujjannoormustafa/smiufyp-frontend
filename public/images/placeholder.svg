@@ -1,0 +1,20 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="512" height="512" fill="#EA352B" fill-opacity="0.05"/>
+<g clip-path="url(#clip0_101_2)">
+<path d="M256 128C189.981 128 138.667 179.314 138.667 245.333C138.667 311.352 189.981 362.667 256 362.667C322.019 362.667 373.333 311.352 373.333 245.333C373.333 179.314 322.019 128 256 128Z" stroke="#EA352B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256 298.667C285.129 298.667 308.667 275.129 308.667 245.333C308.667 215.538 285.129 192 256 192C226.871 192 203.333 215.538 203.333 245.333C203.333 275.129 226.871 298.667 256 298.667Z" stroke="#EA352B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M138.667 245.333H96" stroke="#EA352B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M416 245.333H373.333" stroke="#EA352B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256 128V85.3333" stroke="#EA352B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256 405.333V362.667" stroke="#EA352B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M182.853 172.186L156.426 145.76" stroke="#EA352B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.574 344.907L329.147 318.48" stroke="#EA352B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M182.853 318.48L156.426 344.907" stroke="#EA352B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.574 145.76L329.147 172.186" stroke="#EA352B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_101_2">
+<rect width="320" height="320" fill="white" transform="translate(96 85.3333)"/>
+</clipPath>
+</defs>
+</svg>
